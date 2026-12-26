@@ -1,6 +1,13 @@
 # Equipment Rental & Booking Platform
 
 A starter full-stack assessment project with a React Native (Expo) client, Express REST API and SQLite database.
+## Live Backend Deployment
+
+Backend URL: https://equipment-rental-backend-lmry.onrender.com
+
+Equipment API: https://equipment-rental-backend-lmry.onrender.com/api/equipment
+
+Deployment Platform: Render
 
 ## Requirements
 - Node.js 20+
