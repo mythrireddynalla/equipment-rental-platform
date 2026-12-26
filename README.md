@@ -148,3 +148,16 @@ git add .
 git commit -m "Build equipment rental booking MVP"
 ```
 Create an empty GitHub repository, then follow GitHub's instructions to add its remote and push.
+## Application Screenshots
+
+### 1. Equipment Browsing
+![Equipment Browsing](screenshots/1-browse-equipment.png)
+
+### 2. Booking Confirmation
+![Booking Confirmation](screenshots/2-booking-confirmation.png)
+
+### 3. Booking Conflict Detection
+![Booking Conflict](screenshots/3-booking-conflict.png)
+
+### 4. My Bookings
+![My Bookings](screenshots/4-my-bookings.png)
