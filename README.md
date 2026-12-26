@@ -78,6 +78,60 @@ Tables: `users`, `categories`, `equipment`, `bookings`, `unavailable_periods`.
 - Each equipment item belongs to one category.
 - One equipment item can have many bookings and unavailable periods.
 - Each booking belongs to one equipment item and one customer.
+- ## Entity Relationship Diagram
+
+```mermaid
+erDiagram
+    USERS ||--o{ EQUIPMENT : owns
+    USERS ||--o{ BOOKINGS : creates
+    CATEGORIES ||--o{ EQUIPMENT : contains
+    EQUIPMENT ||--o{ BOOKINGS : receives
+    EQUIPMENT ||--o{ UNAVAILABLE_PERIODS : has
+
+    USERS {
+        int id PK
+        string name
+        string email
+        string role
+    }
+
+    CATEGORIES {
+        int id PK
+        string name
+    }
+
+    EQUIPMENT {
+        int id PK
+        int owner_id FK
+        int category_id FK
+        string name
+        string location
+        float daily_rate
+    }
+
+    BOOKINGS {
+        int id PK
+        int equipment_id FK
+        int customer_id FK
+        date start_date
+        date end_date
+        string status
+    }
+
+    UNAVAILABLE_PERIODS {
+        int id PK
+        int equipment_id FK
+        date start_date
+        date end_date
+    }
+    
+### Step 4: Commit changes
+
+- Commit message: `Add database ER diagram`
+- Select **Commit directly to the main branch**.
+- Click **Commit changes**.
+
+Send me **Done** when completed. Then we'll organize your application screenshots.
 
 ## Important limitations / honest disclosure
 - This is an MVP/demo, not a production-ready marketplace.
